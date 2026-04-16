@@ -1,0 +1,16 @@
+# Google ADK
+google-adk
+
+# Windows UI Automation (Windows only)
+pywinauto
+
+# Screen/mouse/keyboard control
+pyautogui
+Pillow     # Required by pyautogui for screenshots
+
+# Win32 API (Windows only)
+pywin32
+
+# Optional: OCR for reading screen content
+# pytesseract>=0.3.10
+# opencv-python>=4.8.0
